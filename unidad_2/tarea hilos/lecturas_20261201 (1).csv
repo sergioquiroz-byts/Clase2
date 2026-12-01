@@ -1,0 +1,12 @@
+hora,ciudad,temperatura,humedad,origen
+03:01:18,Caicedonia,21.2,85,automática
+03:01:20,Tuluá,25.1,87,manual
+03:01:20,Armenia,28.5,53,manual
+03:01:20,Sevilla,24.2,94,manual
+03:01:21,Armenia,26.4,56,manual
+03:01:21,Caicedonia,31.3,45,manual
+03:01:22,Caicedonia,20.5,78,manual
+03:01:22,Sevilla,19.1,68,manual
+03:01:23,Tuluá,28.0,62,manual
+03:01:32,Sevilla,29.0,86,automática
+03:01:45,Tuluá,20.5,47,automática
