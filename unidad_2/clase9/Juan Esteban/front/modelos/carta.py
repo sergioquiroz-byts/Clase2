@@ -1,29 +1,37 @@
 import tkinter as tk
-from datetime import datetime
 
 
 class Carta():
 
+    DESTINATARIOS = ('Mamá', 'Papá', 'Hermano', 'Amigo', 'Profesor')
+
     def __init__(self, ventana_principal):
+        self.id = None
         self.fecha = tk.StringVar(ventana_principal)
         self.texto = tk.StringVar(ventana_principal)
         self.remitente = tk.StringVar(ventana_principal)
         self.destinatario = tk.StringVar(ventana_principal)
         self.direccion = tk.StringVar(ventana_principal)
 
+    def cargar(self, datos):
+        self.id = datos['id']
+        self.fecha.set(datos['fecha'])
+        self.texto.set(datos['texto'])
+        self.remitente.set(datos['remitente'])
+        self.destinatario.set(datos['destinatario'])
+        self.direccion.set(datos['direccion'])
+
     def limpiar(self):
-        # La fecha vuelve a hoy porque el selector de fecha no admite vacío.
-        self.fecha.set(datetime.now().strftime('%d/%m/%Y'))
+        self.id = None
+        self.fecha.set('')
         self.texto.set('')
         self.remitente.set('')
         self.destinatario.set('')
         self.direccion.set('')
 
     def a_diccionario(self):
-        # La interfaz muestra dd/mm/aaaa; el servidor espera AAAA-MM-DD.
-        fecha = datetime.strptime(self.fecha.get().strip(), '%d/%m/%Y')
         return {
-            'fecha': fecha.strftime('%Y-%m-%d'),
+            'fecha': self.fecha.get().strip(),
             'texto': self.texto.get().strip(),
             'remitente': self.remitente.get().strip(),
             'destinatario': self.destinatario.get().strip(),

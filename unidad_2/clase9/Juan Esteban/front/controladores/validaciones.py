@@ -24,9 +24,9 @@ class Validaciones():
     @staticmethod
     def validarFecha(valor, campo):
         try:
-            datetime.strptime(valor.strip(), '%d/%m/%Y')
+            datetime.strptime(valor.strip(), '%Y-%m-%d')
         except ValueError:
-            return campo + ': use el formato dd/mm/aaaa.'
+            return campo + ': use el formato AAAA-MM-DD.'
         return None
 
     @staticmethod
@@ -34,6 +34,7 @@ class Validaciones():
         errores = [
             Validaciones.validarFecha(carta.fecha.get(), 'Fecha'),
             Validaciones.validarNombre(carta.remitente.get(), 'Remitente', 3),
+            Validaciones.validarTexto(carta.destinatario.get(), 'Destinatario', 1, 100),
             Validaciones.validarTexto(carta.direccion.get(), 'Dirección', 5, 200),
             Validaciones.validarTexto(carta.texto.get(), 'Texto', 5, 1000),
         ]

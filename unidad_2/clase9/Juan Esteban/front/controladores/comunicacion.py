@@ -13,7 +13,7 @@ class Comunicacion():
     """Única clase que conoce la dirección del servidor y usa requests."""
 
     def __init__(self):
-        self.url = 'http://127.0.0.1:8000/api/'
+        self.url = 'http://localhost:8000/api/'
 
     def peticion(self, metodo, ruta, datos=None, filtros=None):
         try:
