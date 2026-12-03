@@ -1,0 +1,95 @@
+[14:12:56] Caicedonia | Temp: 31.8 °C | Humedad: 75%
+[14:13:00] Sevilla    | Temp: 22.1 °C | Humedad: 56%
+[14:13:03] Tuluá      | Temp: 17.4 °C | Humedad: 53%
+[14:13:04] Armenia    | Temp: 24.1 °C | Humedad: 74%
+[14:13:09] Cali       | Temp: 24.6 °C | Humedad: 53%
+[14:13:13] Caicedonia | Temp: 20.4 °C | Humedad: 74%
+[14:13:17] Sevilla    | Temp: 27.9 °C | Humedad: 82%
+[14:13:20] Tuluá      | Temp: 28.3 °C | Humedad: 51%
+[14:13:23] Armenia    | Temp: 26.6 °C | Humedad: 52%
+[14:13:27] Cali       | Temp: 25.6 °C | Humedad: 72%
+[14:13:31] Caicedonia | Temp: 19.9 °C | Humedad: 61%
+[14:13:34] Sevilla    | Temp: 26.8 °C | Humedad: 49%
+[14:13:41] Tuluá      | Temp: 31.0 °C | Humedad: 79%
+[14:13:44] Armenia    | Temp: 32.5 °C | Humedad: 55%
+[14:13:49] Cali       | Temp: 23.8 °C | Humedad: 64%
+[14:13:53] Caicedonia | Temp: 32.1 °C | Humedad: 56%
+[14:13:58] Sevilla    | Temp: 18.9 °C | Humedad: 92%
+[14:14:01] Tuluá      | Temp: 22.6 °C | Humedad: 45%
+[14:14:04] Armenia    | Temp: 29.1 °C | Humedad: 50%
+[14:14:06] Cali       | Temp: 29.5 °C | Humedad: 95%
+[14:14:11] Caicedonia | Temp: 30.7 °C | Humedad: 42%
+[14:14:13] Sevilla    | Temp: 22.8 °C | Humedad: 48%
+[14:14:15] Tuluá      | Temp: 19.7 °C | Humedad: 95%
+[14:14:17] Armenia    | Temp: 20.3 °C | Humedad: 55%
+[14:14:21] Cali       | Temp: 25.3 °C | Humedad: 41%
+[14:14:26] Caicedonia | Temp: 18.4 °C | Humedad: 50%
+[14:14:28] Sevilla    | Temp: 27.0 °C | Humedad: 49%
+[14:14:31] Tuluá      | Temp: 28.8 °C | Humedad: 48%
+[14:14:34] Armenia    | Temp: 24.7 °C | Humedad: 86%
+[14:14:44] Cali       | Temp: 24.6 °C | Humedad: 75%
+[14:14:52] Caicedonia | Temp: 17.8 °C | Humedad: 85%
+[14:14:58] Sevilla    | Temp: 31.8 °C | Humedad: 62%
+[14:15:00] Tuluá      | Temp: 25.9 °C | Humedad: 50%
+[14:15:03] Armenia    | Temp: 17.0 °C | Humedad: 59%
+[14:15:05] Cali       | Temp: 21.6 °C | Humedad: 64%
+[14:15:19] Caicedonia | Temp: 32.9 °C | Humedad: 80%
+[14:15:21] Sevilla    | Temp: 17.8 °C | Humedad: 64%
+[14:15:23] Tuluá      | Temp: 28.5 °C | Humedad: 86%
+[14:15:25] Armenia    | Temp: 26.6 °C | Humedad: 51%
+[14:15:28] Cali       | Temp: 19.3 °C | Humedad: 94%
+[18:19:02] Caicedonia | Temp: 23.3 °C | Humedad: 41%
+[18:19:05] Sevilla    | Temp: 20.0 °C | Humedad: 63%
+[18:19:08] Tuluá      | Temp: 21.4 °C | Humedad: 53%
+[18:19:09] Armenia    | Temp: 18.7 °C | Humedad: 65%
+[18:19:13] Cali       | Temp: 32.4 °C | Humedad: 40%
+[18:19:17] Caicedonia | Temp: 25.1 °C | Humedad: 73%
+[18:19:20] Sevilla    | Temp: 18.0 °C | Humedad: 83%
+[18:19:32] Tuluá      | Temp: 31.2 °C | Humedad: 43%
+[18:19:34] Armenia    | Temp: 17.5 °C | Humedad: 51%
+[18:19:41] Cali       | Temp: 23.5 °C | Humedad: 90%
+[monitor] 18:19:57 Caicedonia: 24.8 °C, 49 %
+[monitor] 18:20:10 Sevilla: 30.4 °C, 49 %
+[monitor] 18:20:24 Tuluá: 30.0 °C, 43 %
+[monitor] FALLA: El servidor del clima no respondió al consultar Armenia.
+[18:20:42] Caicedonia | Temp: 29.2 °C | Humedad: 86%
+[18:20:44] Sevilla    | Temp: 21.9 °C | Humedad: 91%
+[18:20:47] Tuluá      | Temp: 30.6 °C | Humedad: 68%
+[18:20:53] Armenia    | Temp: 21.1 °C | Humedad: 70%
+[18:20:56] Cali       | Temp: 31.4 °C | Humedad: 41%
+[18:21:00] Caicedonia | Temp: 24.5 °C | Humedad: 57%
+[18:21:02] Sevilla    | Temp: 30.9 °C | Humedad: 74%
+[18:21:05] Tuluá      | Temp: 19.2 °C | Humedad: 42%
+[18:21:09] Armenia    | Temp: 32.2 °C | Humedad: 87%
+[18:21:11] Cali       | Temp: 23.5 °C | Humedad: 88%
+[18:21:15] Caicedonia | Temp: 17.8 °C | Humedad: 84%
+[18:21:18] Sevilla    | Temp: 22.2 °C | Humedad: 52%
+[18:21:21] Tuluá      | Temp: 26.9 °C | Humedad: 77%
+[18:21:24] Armenia    | Temp: 29.0 °C | Humedad: 86%
+[18:21:35] Cali       | Temp: 21.4 °C | Humedad: 84%
+[18:21:38] Caicedonia | Temp: 24.1 °C | Humedad: 87%
+[18:21:40] Sevilla    | Temp: 19.3 °C | Humedad: 71%
+[18:21:49] Tuluá      | Temp: 29.2 °C | Humedad: 55%
+[18:21:51] Armenia    | Temp: 29.4 °C | Humedad: 79%
+[18:21:55] Cali       | Temp: 31.0 °C | Humedad: 63%
+[18:21:59] Caicedonia | Temp: 28.3 °C | Humedad: 46%
+[18:22:03] Sevilla    | Temp: 28.8 °C | Humedad: 76%
+[18:22:13] Tuluá      | SIN RESPUESTA tras 3 intentos
+[18:22:17] Armenia    | Temp: 23.2 °C | Humedad: 53%
+[18:22:19] Cali       | Temp: 23.7 °C | Humedad: 43%
+[18:22:28] Caicedonia | Temp: 20.8 °C | Humedad: 95%
+[18:22:30] Sevilla    | Temp: 30.1 °C | Humedad: 44%
+[18:22:31] Tuluá      | Temp: 19.2 °C | Humedad: 45%
+[18:22:34] Armenia    | Temp: 22.8 °C | Humedad: 62%
+[18:22:37] Cali       | Temp: 24.7 °C | Humedad: 93%
+[18:22:43] Caicedonia | Temp: 28.0 °C | Humedad: 73%
+[18:22:45] Sevilla    | Temp: 22.4 °C | Humedad: 42%
+[18:22:46] Tuluá      | Temp: 27.3 °C | Humedad: 46%
+[18:22:48] Armenia    | Temp: 17.2 °C | Humedad: 43%
+[18:22:50] Cali       | Temp: 21.3 °C | Humedad: 59%
+[18:22:54] Caicedonia | Temp: 22.7 °C | Humedad: 92%
+[monitor] 18:28:36 Caicedonia: 32.1 °C, 42 %
+[manual] FALLA: El servidor del clima no respondió al consultar Tuluá.
+[monitor] 18:28:50 Sevilla: 29.0 °C, 57 %
+[manual] 18:29:01 Armenia: 19.6 °C, 41 %
+[monitor] 18:29:02 Tuluá: 18.4 °C, 80 %

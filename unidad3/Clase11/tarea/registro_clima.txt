@@ -1,0 +1,15 @@
+[monitor] 18:25:52 Caicedonia: 32.1 °C, 42 %
+[manual] 18:25:56 Cali: 31.9 °C, 54 %
+[manual] 18:26:01 Caicedonia: 29.0 °C, 89 %
+[monitor] FALLA: El servidor del clima no respondió al consultar Sevilla.
+[monitor] FALLA: El servidor del clima no respondió al consultar Tuluá.
+[monitor] FALLA: El servidor del clima no respondió al consultar Armenia.
+[monitor] 18:26:42 Cali: 27.1 °C, 71 %
+[monitor] 18:26:53 Caicedonia: 25.5 °C, 94 %
+[monitor] FALLA: El servidor del clima no respondió al consultar Sevilla.
+[manual] FALLA: El servidor del clima no respondió al consultar Tuluá.
+[monitor] 18:27:20 Tuluá: 18.9 °C, 58 %
+[monitor] FALLA: El servidor del clima no respondió al consultar Armenia.
+[monitor] 18:27:46 Cali: 21.5 °C, 90 %
+[monitor] 18:27:58 Caicedonia: 19.7 °C, 74 %
+[monitor] FALLA: El servidor del clima no respondió al consultar Sevilla.
